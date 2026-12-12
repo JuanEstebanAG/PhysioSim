@@ -1,4 +1,4 @@
-# 📈 Teoría de Modelos y Simulación
+# 📈 PhysioSim — Modelado, simulación e identificación de sistemas fisiológicos
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white) ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat&logo=scipy&logoColor=white)
 
